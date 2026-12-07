@@ -1,0 +1,18 @@
+body{
+    margin:0;
+    padding:0;
+    background-color:navy;
+    text-align:center;
+    justify-content: center;
+    color:white;
+}
+a button{
+    padding:20px;
+    border:2px solid black;
+    text-align:center;
+    background-color: green;
+}
+a{
+    text-decoration: none;
+    color:white;
+}
